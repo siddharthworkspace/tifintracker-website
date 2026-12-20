@@ -1,1 +1,1 @@
-# IMPORTANT: Replace this comment with the exact authorization line from your AdMob account before publishing.\n
+google.com, pub-7294582143083989, DIRECT, f08c47fec0942fa0
